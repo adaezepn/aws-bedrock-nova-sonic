@@ -1,0 +1,13 @@
+# Credentials and secrets
+.env
+
+# Personal notes (not for public repo)
+PROJECT_SUMMARY.md
+
+# Python
+*.pyc
+__pycache__/
+
+# Audio/data files
+*.wav
+*.json
